@@ -1,0 +1,6 @@
+{
+  "name": "ArrowMind",
+  "description": "Tactile 2.5D arrow-clearing puzzle quest with 1,000 solvable levels across 10 themed worlds, daily challenges, shop cosmetics, achievements, and offline play.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
